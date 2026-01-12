@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Global Goals</title>
+    <link rel="icon" type="image/png" href="./Assets/images/Goals-Logo.svg">
+    <link rel="stylesheet" href="./Assets/css/reset.css">
+    <link rel="stylesheet" href="./Assets/css/style.css" />
+    <script src="./Assets/js/form.js" type="module" defer></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;700&family=Roboto:wght@300;400;500&display=swap"
+        rel="stylesheet">
+
+    <script src="./Assets/js/script.js" type="module" defer></script>
+</head>
+
+<body>
+    <header>
+
+        <div class="brand">
+            <img src="./Assets/images/Goals-Logo.svg" alt="Global Goals logo">
+            <h1>Global Goals</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#start">Start</a></li>
+                <li><a href="#hvorfor">Hvorfor</a></li>
+                <li><a href="#malene">Målene</a></li>
+                <li><a href="#kontakt">Kontakt</a></li>
+                <li class="nav-newsletter">
+                    <a href="#nyhedsbrev">Nyhedsbrev</a>
+                </li>
+            </ul>
+        </nav>
+
+    </header>
+    <main>
+        <!-- START / INTRO -->
+        <section id="start" class="container">
+            <b>
+                FN’s 17 Verdensmål er en global handlingsplan, der skal skabe
+                en bæredygtig udvikling frem mod 2030.
+            </b>
+
+            <p>
+                Målene dækker sociale, økonomiske og miljømæssige udfordringer
+                og sigter mod at udrydde fattigdom, beskytte planeten og sikre
+                fred og velstand for alle.
+            </p>
+        </section>
+        <!-- HVORFOR -->
+        <section id="hvorfor">
+            <h2>Hvorfor Verdensmål?</h2>
+
+            <figure>
+                <img src="./Assets/images/Quality-Education.jpg" alt="Børn">
+                <figcaption>
+                    FN’s 17 verdensmål blev besluttet for at skabe en fælles, global
+                    handlingsplan for at løse nogle af de største udfordringer,
+                    verden står overfor. De blev vedtaget enstemmigt af alle FN’s
+                    medlemslande i 2015 og gælder frem til 2030.
+                </figcaption>
+            </figure>
+
+            <div class="videos">
+                <div class="video-card">
+                    <h3>The Largest Lesson</h3>
+                    <video src="./Assets/images/Media/Happens-In-An-Hour.mp4" muted controls></video>
+                </div>
+                <div class="video-card">
+                    <h3>It happens in an Hour</h3>
+                    <video src="./Assets/images/Media/Largest-Lesson.mp4" muted controls></video>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- MALENE -->
+        <section id="malene">
+
+            <h2>De 17 Verdensmål</h2>
+
+            <ul class="goals-list">
+                <li><img src="./Assets/images/Goals/Goal-01.svg" alt="No Poverty"></li>
+                <li><img src="./Assets/images/Goals/Goal-02.svg" alt="Zero Hunger"></li>
+                <li><img src="./Assets/images/Goals/Goal-03.svg" alt="Good Health and Well-being"></li>
+                <li><img src="./Assets/images/Goals/Goal-04.svg" alt="Quality Education"></li>
+                <li><img src="./Assets/images/Goals/Goal-05.svg" alt="Gender Equality"></li>
+                <li><img src="./Assets/images/Goals/Goal-06.svg" alt="Clean Water and Sanitation"></li>
+                <li><img src="./Assets/images/Goals/Goal-07.svg" alt="Affordable and Clean Energy"></li>
+                <li><img src="./Assets/images/Goals/Goal-08.svg" alt="Decent Work and Economic Growth"></li>
+                <li><img src="./Assets/images/Goals/Goal-09.svg" alt="Industry, Innovation and Infrastructure"></li>
+                <li><img src="./Assets/images/Goals/Goal-10.svg" alt="Reduced Inequalities"></li>
+                <li><img src="./Assets/images/Goals/Goal-11.svg" alt="Sustainable Cities and Communities"></li>
+                <li><img src="./Assets/images/Goals/Goal-12.svg" alt="Responsible Consumption and Production"></li>
+                <li><img src="./Assets/images/Goals/Goal-13.svg" alt="Climate Action"></li>
+                <li><img src="./Assets/images/Goals/Goal-14.svg" alt="Life Below Water"></li>
+                <li><img src="./Assets/images/Goals/Goal-15.svg" alt="Life on Land"></li>
+                <li><img src="./Assets/images/Goals/Goal-16.svg" alt="Peace, Justice and Strong Institutions"></li>
+                <li><img src="./Assets/images/Goals/Goal-17.svg" alt="Partnerships for the Goals"></li>
+                <li><img src="./Assets/images/Goals/Goals.svg" alt="Global Goals"></li>
+            </ul>
+
+        </section>
+    </main>
+    <!-- FOOTER -->
+    <footer id="kontakt">
+
+        <div class="contact">
+            <form id="contact-form" novalidate>
+
+                <fieldset class="contact-form">
+                    <legend>
+                        <h2>Kontakt</h2>
+                    </legend>
+
+                    <label for="firstname">Fornavn:</label>
+                    <input type="text" id="firstname" name="firstname" placeholder="Fornavn">
+
+                    <label for="lastname">Efternavn:</label>
+                    <input type="text" id="lastname" name="lastname" placeholder="Efternavn">
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="DinEmail@mail.com">
+
+                    <label for="message">Skriv Besked her:</label>
+                    <textarea id="message" name="message" placeholder="Kommentar" rows="6"></textarea>
+
+                    <button type="reset">Fortryd</button>
+                    <button type="submit">Send besked</button>
+                </fieldset>
+
+            </form>
+        </div>
+
+        <address>
+            UN City Copenhagen, Marmorvej 51 2100 Copenhagen, Denmark |
+            <a href="mailto:info@skovbakken.dk">info@skovbakken.dk</a> |
+            9812 3456<br>
+            Bank: 5110-7184-5818-4C | CVR: 75164513
+        </address>
+
+    </footer>
+
+</body>
+
+</html>
